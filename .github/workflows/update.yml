@@ -29,14 +29,17 @@ jobs:
                   rows.append({"mint": m, "symbol": d.get("symbol"), "risk_score": d.get("risk_score"), "top10_share": d.get("top10_share")})
               except Exception as e:
                   rows.append({"mint": m, "error": str(e)})
-          out = {"generated_at": datetime.datetime.utcnow().isoformat() + "Z", "source": base, "count": len(rows), "tokens": rows}
+          now = datetime.datetime.utcnow()
+          out = {"generated_at": now.isoformat() + "Z", "source": base, "count": len(rows), "tokens": rows}
           os.makedirs("data", exist_ok=True)
-          open("data/latest.json", "w").write(json.dumps(out, indent=2))
+          payload = json.dumps(out, indent=2)
+          open("data/latest.json", "w").write(payload)
+          open("data/" + now.strftime("%Y-%m-%d") + ".json", "w").write(payload)
           PY
       - name: Commit
         run: |
           git config user.name "strata-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/latest.json
+          git add data
           git commit -m "Update risk data" || echo "no changes"
           git push
