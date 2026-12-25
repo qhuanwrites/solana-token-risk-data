@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:14:40.400415Z",
+  "generated_at": "2026-12-25T07:15:45.591160Z",
   "source": "https://strataagent.pythonanywhere.com",
   "count": 20,
   "tokens": [
@@ -10,9 +10,9 @@
       "top10_share": null
     },
     {
-      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
       "symbol": null,
-      "risk_score": 70,
+      "risk_score": 65,
       "top10_share": null
     },
     {
@@ -22,27 +22,9 @@
       "top10_share": null
     },
     {
-      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "symbol": null,
-      "risk_score": 65,
-      "top10_share": null
-    },
-    {
-      "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "symbol": null,
-      "risk_score": 100,
-      "top10_share": null
-    },
-    {
-      "mint": "GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH",
-      "symbol": null,
-      "risk_score": 0,
-      "top10_share": null
-    },
-    {
-      "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
-      "symbol": null,
-      "risk_score": 0,
+      "risk_score": 70,
       "top10_share": null
     },
     {
@@ -58,27 +40,21 @@
       "top10_share": null
     },
     {
-      "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+      "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
       "symbol": null,
       "risk_score": 100,
       "top10_share": null
     },
     {
-      "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
       "symbol": null,
       "risk_score": 0,
       "top10_share": null
     },
     {
-      "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+      "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
       "symbol": null,
-      "risk_score": 65,
-      "top10_share": null
-    },
-    {
-      "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
-      "symbol": null,
-      "risk_score": 30,
+      "risk_score": 100,
       "top10_share": null
     },
     {
@@ -88,39 +64,63 @@
       "top10_share": null
     },
     {
-      "mint": "3JgFwoYV74f6LwWjQWnr3YDPFnmBdwQfNyubv99jqUoq",
+      "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
+      "symbol": null,
+      "risk_score": 30,
+      "top10_share": null
+    },
+    {
+      "mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+      "symbol": null,
+      "risk_score": 90,
+      "top10_share": null
+    },
+    {
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
       "symbol": null,
       "risk_score": 65,
       "top10_share": null
     },
     {
-      "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+      "mint": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "symbol": null,
+      "risk_score": 40,
+      "top10_share": null
+    },
+    {
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "symbol": null,
+      "risk_score": 90,
+      "top10_share": null
+    },
+    {
+      "mint": "Awho1TomV5ZiaEK5VS4B8woaLJT6x4cxyNGL4goJgrwV",
+      "symbol": null,
+      "risk_score": 85,
+      "top10_share": null
+    },
+    {
+      "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "symbol": null,
       "risk_score": 0,
-      "top10_share": null
-    },
-    {
-      "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump",
-      "symbol": null,
-      "risk_score": 100,
-      "top10_share": null
-    },
-    {
-      "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
-      "symbol": null,
-      "risk_score": 100,
-      "top10_share": null
-    },
-    {
-      "mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
-      "symbol": null,
-      "risk_score": 100,
-      "top10_share": null
-    },
-    {
-      "mint": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
-      "symbol": null,
-      "risk_score": 100,
       "top10_share": null
     }
   ]
