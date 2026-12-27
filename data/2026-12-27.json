@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-27T07:01:11.486061Z",
+  "source": "https://strataagent.pythonanywhere.com",
+  "count": 20,
+  "tokens": [
+    {
+      "mint": "So11111111111111111111111111111111111111112",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "symbol": null,
+      "risk_score": 65,
+      "top10_share": null
+    },
+    {
+      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "symbol": null,
+      "risk_score": 70,
+      "top10_share": null
+    },
+    {
+      "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "symbol": null,
+      "risk_score": 0,
+      "top10_share": null
+    },
+    {
+      "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
+      "symbol": null,
+      "risk_score": 0,
+      "top10_share": null
+    },
+    {
+      "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+      "symbol": null,
+      "risk_score": 30,
+      "top10_share": null
+    },
+    {
+      "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "symbol": null,
+      "risk_score": 0,
+      "top10_share": null
+    },
+    {
+      "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
+      "symbol": null,
+      "risk_score": 30,
+      "top10_share": null
+    },
+    {
+      "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+      "symbol": null,
+      "risk_score": 85,
+      "top10_share": null
+    },
+    {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    },
+    {
+      "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+      "symbol": null,
+      "risk_score": 0,
+      "top10_share": null
+    },
+    {
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": null,
+      "risk_score": 100,
+      "top10_share": null
+    }
+  ]
+}
